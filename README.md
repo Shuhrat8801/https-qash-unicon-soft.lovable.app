@@ -1,0 +1,1 @@
+# https-qash-unicon-soft.lovable.app
